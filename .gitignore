@@ -1,0 +1,11 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local cache/data directories
+.rag_cache/
+
+# Local outputs
+answer.html
+eval_results.json
